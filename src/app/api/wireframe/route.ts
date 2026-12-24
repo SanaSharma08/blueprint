@@ -17,7 +17,7 @@ export async function POST(request: Request) {
     }
 
     const response = await openai.responses.create({
-      model: "gpt-5-mini",
+      model: "gpt-6-luna",
       input: `
 You are Blueprint, an AI product designer.
 
